@@ -13,3 +13,15 @@ wheels/
 .env
 .env.*
 !.env.example
+
+# SQLite Database
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Google Cloud Service Account Keys
+*service_account*.json
+sentinel-*.json
+*.key.json
